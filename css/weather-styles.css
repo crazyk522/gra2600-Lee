@@ -1,77 +1,247 @@
-.hero {
-  background-color: #1f4e79;
-  color: white;
-  text-align: center;
-  padding: 40px 20px;
-  border-radius: 12px;
-  max-width: 1100px;
-  margin: 0 auto 30px auto;
+/* Weather page background */
+body.forecast-page {
+    background-color: #e8f1f5;
+    font-family: Arial, sans-serif;
+    color: #263238;
 }
+
+/* Weather hero banner */
+.forecast-page .hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Weather page title */
+.forecast-page .hero h1 {
+    color: white;
+    background: transparent;
+    font-size: 40px;
+    text-shadow: 2px 2px 6px black;
+    margin-bottom: 25px;
+}
+
+/* Current conditions container */
+#current-conditions {
+    background-color: rgba(15, 50, 70, 0.85);
+    border-radius: 16px;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+}
+
+/* Current conditions heading */
+#current-conditions h2 {
+    grid-column: 1 / -1;
+    background: transparent;
+    color: white;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Current weather icon */
+#current-conditions .current-icon {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* Current temperature */
+#current-conditions .current-temp {
+    font-size: 56px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+/* Current weather description */
+#current-conditions .current-label {
+    grid-column: 1 / -1;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Current conditions text */
+#current-conditions p {
+    background: transparent;
+    color: white;
+    margin: 5px 0;
+}
+
+/* Current wind speed */
+#current-conditions p:last-child {
+    grid-column: 1 / -1;
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+    padding-top: 15px;
+    width: 100%;
+    font-size: 18px;
+}
+
+/* Weekly forecast heading */
+.forecast-heading {
+    background: transparent;
+    color: #164e63;
+    text-align: center;
+    font-size: 30px;
+    margin: 35px 0 10px;
+}
+
+/* Seven-day forecast layout */
 #weather-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
-  max-width: 1100px;
-  margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 20px auto 40px;
+    padding: 20px;
 }
 
-.card {
-  background-color: white;
-  border-radius: 12px;
-  padding: 20px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  text-align: center;
+/* Individual forecast cards */
+#weather-container .card {
+    background-color: white;
+    color: #263238;
+    border: none;
+    border-top: 5px solid #164e63;
+    border-radius: 16px;
+    padding: 25px 15px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.card h2 {
-  margin-top: 0;
-  font-size: 1.2rem;
+/* Forecast card hover effect */
+#weather-container .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-.card p {
-  margin: 8px 0;
+/* Forecast dates */
+#weather-container .card h2 {
+    background: transparent;
+    color: #164e63;
+    font-size: 22px;
+    margin: 0 0 15px;
 }
+
+/* Forecast text */
+#weather-container .card p {
+    background: transparent;
+    color: #263238;
+    font-size: 17px;
+    margin: 6px 0;
+}
+
 /* Daily weather icons */
-#weather-container .condition-icon {
-  width: 80px;
-  height: 80px;
-  object-fit: contain;
-  margin: 10px auto;
+#weather-container .card .condition-icon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 0;
+    margin: 10px auto;
+    order: 1;
 }
 
-.condition-label {
-  font-weight: bold;
+/* Daily weather condition */
+#weather-container .card .condition-label {
+    color: #164e63;
+    font-size: 20px;
+    font-weight: bold;
+    order: 2;
+}
+
+/* High temperature */
+#weather-container .card p:nth-of-type(1):not(.condition-label),
+#weather-container .card p:nth-of-type(2):not(.condition-label) {
+    font-weight: bold;
+}
+
+/* Keep date at the top */
+#weather-container .card h2 {
+    order: 0;
+}
+
+/* Temperature and UV information */
+#weather-container .card p {
+    order: 3;
 }
 
 /* Wind icons */
-#weather-container .wind-icon {
-  width: 100px;
-  height: 80px;
-  object-fit: contain;
-  margin: 10px auto;
+#weather-container .card .wind-icon {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 0;
+    margin: 15px auto 5px;
+    order: 4;
 }
 
-.wind-line {
-  font-size: 16px;
-  font-weight: bold;
+/* Wind speed text */
+#weather-container .card .wind-line {
+    color: #164e63;
+    font-size: 18px;
+    font-weight: bold;
+    border-top: 1px solid #dce5eb;
+    padding-top: 12px;
+    width: 100%;
+    order: 5;
 }
 
-/* Weather hero */
-.hero {
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 350px;
-  height: auto;
-  padding: 20px;
+/* Tablet layout */
+@media (max-width: 900px) {
+    #weather-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
 }
 
-/* Current conditions */
-#current-conditions {
-  background-color: transparent;
-  border-radius: 12px;
-  padding: 20px;
-  max-width: 350px;
-  margin: 0 auto;
-  text-align: center;
+/* Mobile layout */
+@media (max-width: 500px) {
+    .forecast-page .hero {
+        padding: 25px 15px;
+    }
+
+    .forecast-page .hero h1 {
+        font-size: 28px;
+    }
+
+    #current-conditions {
+        padding: 20px;
+    }
+
+    #current-conditions .current-temp {
+        font-size: 44px;
+    }
+
+    #current-conditions .current-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    #weather-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
 }
