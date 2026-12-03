@@ -10,9 +10,20 @@ function loadInclude(id, url) {
             }
             return response.text();
         })
-        .then(html => {
-            target.innerHTML = html;
-        })
+.then(html => {
+    target.innerHTML = html;
+
+    // Change the header title on the forecast page only
+    if (id === "site-header" &&
+        window.location.pathname.includes("forecast")) {
+
+        const logo = target.querySelector(".logo");
+
+        if (logo) {
+            logo.textContent = "Weather Forecast";
+        }
+    }
+})
         .catch(error => {
             console.error("Include failed:", error);
         });

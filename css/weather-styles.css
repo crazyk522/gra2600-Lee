@@ -1,0 +1,77 @@
+.hero {
+  background-color: #1f4e79;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+}
+#weather-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 8px 0;
+}
+/* Daily weather icons */
+#weather-container .condition-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+.condition-label {
+  font-weight: bold;
+}
+
+/* Wind icons */
+#weather-container .wind-icon {
+  width: 100px;
+  height: 80px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+.wind-line {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Weather hero */
+.hero {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 350px;
+  height: auto;
+  padding: 20px;
+}
+
+/* Current conditions */
+#current-conditions {
+  background-color: transparent;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 350px;
+  margin: 0 auto;
+  text-align: center;
+}

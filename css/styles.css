@@ -694,3 +694,15 @@ h1, h2, h3, h4, h5, h6 {
     background-repeat: no-repeat;
     background-color: #164e63;
 }
+/* Remove header spacing on the forecast page */
+body.forecast-page {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.forecast-page .hero {
+    margin-top: 0;
+}
+* {
+    outline: 1px solid red;
+}
