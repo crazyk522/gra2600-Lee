@@ -977,3 +977,138 @@ a.trip-card h3,
 a.trip-card p {
     text-decoration: none;
 }
+
+/* =========================
+   Additional Booking Page Styling
+   ========================= */
+
+.booking-intro h1 {
+    margin-bottom: 20px;
+}
+
+.booking-intro h2 {
+    margin-bottom: 15px;
+}
+
+/* Booking information sections */
+.booking-information {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #d5e7ed;
+    border-radius: 10px;
+}
+
+.booking-information h2 {
+    margin-bottom: 20px;
+}
+
+.booking-information p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.booking-information ul,
+.booking-information ol {
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+.booking-information li {
+    margin-bottom: 10px;
+}
+
+/* Frequently asked questions */
+.booking-faq {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.booking-faq h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Individual FAQ boxes */
+.booking-faq details {
+    background-color: #d5e7ed;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+/* Clickable questions */
+.booking-faq summary {
+    background-color: #164e63;
+    color: white;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booking-faq summary:hover {
+    background-color: #24718a;
+}
+
+/* FAQ answers */
+.booking-faq details p {
+    padding: 20px;
+    line-height: 1.7;
+}
+
+/* Weather and contact section */
+.booking-help {
+    background-color: #d5e7ed;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.booking-help h2 {
+    margin-bottom: 20px;
+}
+
+.booking-help p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+/* Navigation buttons */
+.booking-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.booking-link {
+    display: inline-block;
+    background-color: #164e63;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.booking-link:hover {
+    background-color: #24718a;
+    color: white;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+
+    .booking-information {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .booking-faq {
+        padding: 15px;
+    }
+
+    .booking-links {
+        flex-direction: column;
+    }
+}

@@ -17,42 +17,74 @@
     <!-- Website navigation -->
     <header id="site-header" class="site-header"></header>
 
-<h1>Book Your Fishing Trip</h1>
-
     <main class="container">
 
+        <!-- Booking introduction -->
         <section class="booking-intro">
+
+            <h1>Book Your Fishing Trip</h1>
+
             <h2>Plan Your Fishing Adventure</h2>
 
             <p>
                 Ready to spend a day fishing with
-                Waterford Fishing Charter?
-                Fill out the form below to request
-                your fishing trip.
+                Waterford Fishing Charter? Whether you
+                are planning a family outing or a fishing
+                adventure with friends, we look forward
+                to helping you plan your trip.
             </p>
+
+            <p>
+                Fill out the booking request form below
+                with your preferred date, trip type,
+                and number of guests.
+            </p>
+
+        </section>
+
+        <!-- Booking instructions -->
+        <section class="booking-information">
+
+            <h2>How to Book Your Trip</h2>
+
+            <ol>
+                <li>Choose your preferred fishing trip.</li>
+                <li>Select your preferred fishing date.</li>
+                <li>Enter the number of guests.</li>
+                <li>Provide your contact information.</li>
+                <li>Submit your booking request.</li>
+            </ol>
+
+            <p>
+                Once we receive your request, we will
+                contact you to discuss availability
+                and confirm your trip details.
+            </p>
+
         </section>
 
         <!-- Booking request form -->
         <section class="booking-form-section">
 
             <h2>Booking Request</h2>
- 
-<form action="https://api.web3forms.com/submit"
-      method="POST"
-      class="booking-form">
 
-    <!-- Web3Forms access key -->
-    <input type="hidden"
-           name="access_key"
-           value="472447b0-b587-4bcd-b2c5-b4fe84ab8b6a">
+            <form action="https://api.web3forms.com/submit"
+                  method="POST"
+                  class="booking-form">
 
-    <!-- Email subject -->
-    <input type="hidden"
-           name="subject"
-           value="New Waterford Fishing Charter Booking">
+                <!-- Web3Forms access key -->
+                <input type="hidden"
+                       name="access_key"
+                       value="YOUR_EXISTING_ACCESS_KEY">
+
+                <!-- Email subject -->
+                <input type="hidden"
+                       name="subject"
+                       value="New Waterford Fishing Charter Booking">
 
                 <!-- Customer name -->
                 <label for="customer-name">Full Name</label>
+
                 <input type="text"
                        id="customer-name"
                        name="name"
@@ -60,6 +92,7 @@
 
                 <!-- Email -->
                 <label for="customer-email">Email Address</label>
+
                 <input type="email"
                        id="customer-email"
                        name="email"
@@ -67,6 +100,7 @@
 
                 <!-- Phone -->
                 <label for="customer-phone">Phone Number</label>
+
                 <input type="tel"
                        id="customer-phone"
                        name="phone"
@@ -74,24 +108,32 @@
 
                 <!-- Fishing trip -->
                 <label for="trip-type">Choose Your Trip</label>
+
                 <select id="trip-type"
                         name="trip_type"
                         required>
 
                     <option value="">Select a Trip</option>
+
                     <option value="Half-Day Fishing Trip">
                         Half-Day Fishing Trip
                     </option>
+
                     <option value="Full-Day Fishing Trip">
                         Full-Day Fishing Trip
                     </option>
+
                     <option value="Private Fishing Charter">
                         Private Fishing Charter
                     </option>
+
                 </select>
 
                 <!-- Date -->
-                <label for="trip-date">Preferred Fishing Date</label>
+                <label for="trip-date">
+                    Preferred Fishing Date
+                </label>
+
                 <input type="date"
                        id="trip-date"
                        name="preferred_date"
@@ -99,6 +141,7 @@
 
                 <!-- Number of people -->
                 <label for="guest-count">Number of Guests</label>
+
                 <input type="number"
                        id="guest-count"
                        name="guests"
@@ -113,7 +156,7 @@
                 <textarea id="special-requests"
                           name="special_requests"
                           rows="5"
-                          placeholder="Any specific captain or boat?"></textarea>
+                          placeholder="Any specific captain, boat, or special requests?"></textarea>
 
                 <p class="booking-notice">
                     Submitting this form is a booking
@@ -122,12 +165,135 @@
                     availability.
                 </p>
 
-                <!-- Submit -->
+                <!-- Submit button -->
                 <button type="submit" class="booking-button">
                     Request Booking
                 </button>
 
             </form>
+
+        </section>
+
+        <!-- Trip preparation -->
+        <section class="booking-information">
+
+            <h2>What Should You Bring?</h2>
+
+            <p>
+                Preparing for your fishing trip can help
+                make your experience more comfortable
+                and enjoyable. We recommend bringing:
+            </p>
+
+            <ul>
+                <li>Sunscreen</li>
+                <li>Sunglasses and a hat</li>
+                <li>Comfortable, weather-appropriate clothing</li>
+                <li>Non-slip shoes</li>
+                <li>Water, snacks, and lunch</li>
+                <li>A camera or phone for photos</li>
+                <li>Motion sickness medication if appropriate</li>
+            </ul>
+
+        </section>
+
+        <!-- Frequently asked questions -->
+        <section class="booking-faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Do I need fishing experience?</summary>
+
+                <p>
+                    No. Our fishing trips are suitable
+                    for beginners and experienced anglers.
+                    Your captain can provide guidance
+                    throughout your trip.
+                </p>
+            </details>
+
+            <details>
+                <summary>Is my booking automatically confirmed?</summary>
+
+                <p>
+                    No. Submitting the booking form sends
+                    a request. Your reservation will need
+                    to be confirmed based on availability.
+                </p>
+            </details>
+
+            <details>
+                <summary>What happens if the weather is bad?</summary>
+
+                <p>
+                    Weather conditions can affect fishing
+                    trips. Contact your captain to discuss
+                    departure conditions and any necessary
+                    scheduling changes.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I request a specific captain or boat?</summary>
+
+                <p>
+                    Yes. Include your preferred captain
+                    or boat in the additional information
+                    section of the booking form.
+                    Requests are subject to availability.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I bring my family?</summary>
+
+                <p>
+                    Families are welcome. Contact us
+                    before booking to discuss the ages
+                    of your guests and suitable trip options.
+                </p>
+            </details>
+
+            <details>
+                <summary>What fishing equipment should I bring?</summary>
+
+                <p>
+                    Contact us before your trip to confirm
+                    what fishing equipment is provided
+                    and whether you need to bring anything.
+                </p>
+            </details>
+
+        </section>
+
+        <!-- Weather and contact information -->
+        <section class="booking-help">
+
+            <h2>Prepare for Your Fishing Adventure</h2>
+
+            <p>
+                Check our live seven-day weather forecast
+                before your trip. If you have any questions
+                about booking or preparing for your fishing
+                adventure, feel free to contact us.
+            </p>
+
+            <div class="booking-links">
+
+                <a href="weather.html" class="booking-link">
+                    Check Weather Forecast
+                </a>
+
+                <a href="trips.html" class="booking-link">
+                    View Fishing Trips
+                </a>
+
+                <a href="contact.html" class="booking-link">
+                    Contact Us
+                </a>
+
+            </div>
 
         </section>
 
