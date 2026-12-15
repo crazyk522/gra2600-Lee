@@ -1,0 +1,1885 @@
+/**
+ * Copyright (c) 2016 "Fronteer LTD". All rights reserved.
+ */
+
+/* ANIMATIONS */
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ANGULAR */
+
+[data-ng-cloak] {
+    display: none !important;
+}
+
+/* OVERRRIDES */
+
+body {
+    background-color: transparent;
+}
+
+.btn {
+    /* We allow material icons in buttons which increase the content space a bit. Increase
+       line-height to allow buttons without an icon retain same height with buttons that
+       do have an icon */
+    line-height: 1.7857;
+}
+
+.btn:focus,
+.btn:hover {
+    transition: -webkit-transform 100ms, background-color 250ms, color 250ms, box-shadow 250ms, opacity 250ms;
+    transition: transform 100ms, background-color 250ms, color 250ms, box-shadow 250ms, opacity 250ms;
+}
+
+.btn.btn-primary {
+    background-color: #0078B0;
+    border: 1px solid #006999;
+}
+
+.btn.btn-primary img {
+    box-sizing: content-box;
+    padding-right: 8px;
+}
+
+[dir="rtl"] .btn.btn-primary img {
+    padding-right: unset;
+    padding-left: 8px;
+}
+
+.btn.btn-primary:focus,
+.btn.btn-primary:hover {
+    background: #006999;
+}
+
+.modal-backdrop {
+    background-color: #272727;
+    opacity: 0.7;
+}
+
+.modal .modal-header,
+.modal .modal-body,
+.modal .modal-footer {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.modal .modal-header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 30px;
+}
+
+[dir="rtl"] .modal-header h2 {
+    display: inline-block;
+}
+
+.modal .modal-header .ally-av-select {
+    line-height: 24px;
+}
+
+.modal-header .close {
+    line-height: 0;
+    opacity: 1;
+    padding: 6px;
+    text-shadow: none;
+}
+
+.modal-header .close i {
+    font-size: 24px;
+}
+
+.modal-header button.close {
+    border: 2px solid transparent;
+}
+
+[dir="rtl"] .modal-header button.close {
+    float: left;
+}
+
+.modal-header button.close:hover {
+    background: #222;
+    border-radius: 3px;
+    color: #FFF;
+}
+
+.modal-header button.close:focus,
+.modal-header button.close:active {
+    background: #EAECEC;
+    border-radius: 3px;
+    color: #222;
+}
+
+.modal .modal-body {
+    padding-bottom: 38px;
+    padding-top: 24px;
+    line-height: 19px;
+}
+
+.modal .modal-body h3 {
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 16px;
+}
+
+/* When the first child of the modal is another header, we don't need more spacing in addition to the header padding. */
+.modal .modal-body > h3:first-child {
+    margin-top: 0;
+}
+
+.ally-additional-help-student > button {
+    background-color: transparent;
+    border: none;
+    color: #000;
+    font-weight: 500;
+    margin-top: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.ally-additional-help-student > button > span {
+    text-decoration: underline;
+}
+
+.modal-body .radio input {
+    height: 13px;
+    margin-top: 15px;
+}
+
+.modal-body .radio label {
+    border-bottom: 1px solid #EAECEC;
+    display: flex;
+    margin-top: 10px;
+    padding-bottom: 4px;
+    width: 100%;
+}
+
+.modal-body > .radio > div:nth-child(2) label {
+    margin-top: 0;
+}
+
+.modal-body .radio legend,
+.modal-body .radio div:last-of-type label {
+    border-bottom: none;
+}
+
+.modal-body .radio legend {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.modal .modal-footer {
+    background-color: #F5F5F5;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+[tabindex="-1"]:focus {
+    outline: none;
+}
+
+/** Slightly change layout of the following to RTL */
+
+[dir="rtl"] .modal-footer {
+    display: block !important;
+}
+
+[dir="rtl"] .modal-footer .btn + .btn {
+    margin-left: unset;
+}
+
+[dir="rtl"] div.modal-footer {
+    text-align: left !important;
+}
+
+[dir="rtl"] .downloadlink-container > div.downloadlink-description > span {
+    text-align: -webkit-match-parent;
+}
+
+/** Revert the text inside of mirrored icon-element. */
+[dir="rtl"] span.ally-av-tab-icons.ally-av-download-options > span,
+[dir="rtl"] span.ally-av-tab-icons.ally-av-library-reference > span {
+    display: inline-block;
+    transform: scaleX(-1);
+    position: relative;
+}
+
+[dir="rtl"] span.ally-av-tab-icons.ally-av-download-options > span {
+    left: 24px;
+    bottom: 8px;
+}
+
+[dir="rtl"] span.ally-av-tab-icons.ally-av-library-reference > span {
+    left: 29px;
+    bottom: 8px;
+}
+
+[dir="rtl"] .modal-header .pull-left {
+    float: unset !important;
+}
+
+[dir="rtl"] .modal-header .modal-title {
+    padding-right: 8px;
+}
+
+/* MATERIAL ICONS */
+
+.material-icons {
+    font-size: 52px;
+}
+
+/* ACCESSIBLE VERSIONS */
+
+.ally-av-mask {
+    background-color: #000;
+    bottom: 0;
+    left: 0;
+    opacity: 0.75;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.ally-av-modal {
+    display: block;
+    overflow-y: auto;
+}
+
+.ally-av-modal button.download-button > span {
+    -ms-flex-align: center;
+    align-items: center;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.ally-av-modal button.download-button > span i {
+    -ms-flex: 0 0 auto;
+    flex: 0 0 auto;
+    margin-right: 5px;
+}
+
+.ally-av-modal button.download-button > span span {
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+}
+
+.ally-av-modal button.download-button > span i.material-icons {
+    font-size: 24px;
+}
+
+.ally-av-indicator {
+    margin: 0 0 15px;
+}
+
+.ally-av-loading {
+    animation: spin 1s linear infinite;
+
+    /* Due to what appears to be an IE11 bug, this spinner has to start at `z-index: -1`. Once the <img /> tag has
+       loaded onto the DOM, we use JavaScript to set `z-index: 0`. If we just let this render initially without this
+       trick, IE doesn't display the modal and the mask, and it only displays the spinner */
+    z-index: -1;
+}
+
+/* Loading modal page */
+
+#ally-av-loading-container {
+    text-align: center;
+}
+
+#ally-av-loading-container > img {
+    margin-top: 15px;
+    width: 60px;
+}
+
+.ally-af-loading-container {
+    text-align: center;
+}
+
+.ally-af-loading-container > img {
+    margin-top: 15px;
+    width: 60px;
+}
+
+.ally-av-options .modal-body {
+    padding-bottom: 20px;
+    padding-top: 0;
+}
+
+/* Download options: cap the dialog to the window so Cancel and Download stay in view and only
+   the format list scrolls. Not on short windows (zoom, reflow), where the fixed header and footer
+   would leave the list no room, nor on BB mobile, which has its own full-height layout. */
+@media (min-height: 500px) {
+    body:not(.ally-av-platform-ui-bbmobile) .ally-av-modal-view-download-options {
+        display: flex;
+        flex-direction: column;
+        max-height: calc(100vh - 60px);
+    }
+
+    body:not(.ally-av-platform-ui-bbmobile) .ally-av-modal-view-download-options .ally-av-options,
+    body:not(.ally-av-platform-ui-bbmobile) .ally-av-modal-view-download-options .ally-av-options > form {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    body:not(.ally-av-platform-ui-bbmobile) .ally-av-modal-view-download-options .ally-av-options .modal-body {
+        min-height: 0;
+        overflow-y: auto;
+    }
+
+    body:not(.ally-av-platform-ui-bbmobile) .ally-av-modal-view-download-options .modal-footer {
+        flex-shrink: 0;
+    }
+
+    /* Schoology's dialog has a 10px border on each side; body. so it outranks the rule above. */
+    body.ally-av-lms-schoology .ally-av-modal-view-download-options {
+        max-height: calc(100vh - 80px);
+    }
+}
+
+/* Schoology also moves the dialog 100px down from 600px tall. */
+@media (min-height: 600px) {
+    body.ally-av-lms-schoology .ally-av-modal-view-download-options {
+        max-height: calc(100vh - 220px);
+    }
+}
+
+.ally-av-options .ally-av-option input[type="radio"] {
+    cursor: pointer;
+}
+
+.ally-target-language {
+    margin-left: 74px;
+}
+
+[dir="rtl"] .ally-target-language {
+    margin-left: unset;
+    margin-right: 74px;
+}
+
+/* Custom icons for each type */
+
+[dir="rtl"] .ally-av-option {
+    margin-left: 20px;
+}
+
+.ally-av-icon span {
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+}
+
+.ally-av-format-OcredPdf {
+    background-image: url(/static/iconCustomOCRed.a271ccb513d6a4f89c0c.svg);
+}
+
+[dir="rtl"] .ally-av-format-OcredPdf {
+    background-image: url(/static/iconCustomOCRed-rtl.4fd6f0d6b7d12c0fb9bb.svg);
+}
+
+.ally-av-format-Pdf {
+    background-image: url(/static/iconCustomPDF.6be41896d3f9733264aa.svg);
+}
+
+[dir="rtl"] .ally-av-format-Pdf {
+    background-image: url(/static/iconCustomPDF-rtl.4a6f20199992bab1ad74.svg);
+}
+
+.ally-av-format-Enhanced {
+    background-image: url(/static/iconCustomEnhanced.84ded99193be9c76cb7e.svg);
+}
+
+[dir="rtl"] .ally-av-format-Enhanced {
+    background-image: url(/static/iconCustomEnhanced-rtl.006b75fe69b976b671a5.svg);
+}
+
+.ally-av-format-Tts {
+    background-image: url(/static/iconCustomAudio.3bda969db343ced04e7b.svg);
+}
+
+[dir="rtl"] .ally-av-format-Tts {
+    background-image: url(/static/iconCustomAudio-rtl.e9e8b05ccf35d1379d0c.svg);
+}
+
+.ally-av-format-DevMarkupPdf {
+    background-image: url(/static/iconCustomDevPDF.0ba512908c61f76a22e1.svg);
+}
+
+[dir="rtl"] .ally-av-format-DevMarkupPdf {
+    background-image: url(/static/iconCustomDevPDF-rtl.096031f5bf7762f435b7.svg);
+}
+
+.ally-av-format-Beeline {
+    background-image: url(/static/iconCustomBeeline.4634a0492c934cad4826.svg);
+}
+
+[dir="rtl"] .ally-av-format-Beeline {
+    background-image: url(/static/iconCustomBeeline-rtl.06236a3acfeeff333ead.svg);
+}
+
+.ally-av-format-EnhancedReader {
+    background-image: url(/static/iconCustomEnhancedReader.05ac2bc61517db1d5e34.svg);
+}
+
+[dir="rtl"] .ally-av-format-EnhancedReader {
+    background-image: url(/static/iconCustomEnhancedReader-rtl.f24472cd067af117fbff.svg);
+}
+
+.ally-av-format-Tactile {
+    background-image: url(/static/iconCustomTactile.1919b5b22caaf8323269.svg);
+}
+
+.ally-av-format-Html {
+    background-image: url(/static/iconCustomHTML.3fc7864d7bd34e11fb8e.svg);
+}
+
+.ally-av-format-Epub {
+    background-image: url(/static/iconCustomEpub.dc8889ae3cea7c3f40e2.svg);
+}
+
+.ally-av-format-Braille {
+    background-image: url(/static/iconCustomBraille.88468f2b8d261a282b2c.svg);
+}
+
+.ally-av-format-Translation {
+    background-image: url(/static/iconCustomTranslated.e32fd599677953560ddc.svg);
+}
+
+.ally-av-format-ImmersiveReader {
+    background-image: url(/static/iconCustomImmersiveReader.0de290284652c035e93b.svg);
+}
+
+[dir="rtl"] .ally-av-format-Html,
+[dir="rtl"] .ally-av-format-Epub,
+[dir="rtl"] .ally-av-format-Braille,
+[dir="rtl"] .ally-av-format-Translation,
+[dir="rtl"] .ally-av-help-modal-expert-succeeded > img,
+[dir="rtl"] .ally-av-disabled-modal-content > img,
+[dir="rtl"] span.ally-av-tab-icons.ally-av-download-options,
+[dir="rtl"] span.ally-av-tab-icons.ally-av-library-reference {
+    transform: scaleX(-1);
+}
+
+.ally-av-title {
+    display: flex;
+    flex-direction: row;
+}
+
+.ally-av-info {
+    display: flex;
+    flex-direction: column;
+    margin: 0 16px;
+}
+
+/* Enable / disable AV */
+
+.ally-av-select {
+    display: inline-block;
+}
+
+.ally-av-select button {
+    background-color: transparent;
+    border: none;
+    margin: 2px 4px;
+}
+
+.ally-av-select button:hover {
+    background: #222;
+    border-radius: 3px;
+    color: #FFF;
+}
+
+.ally-av-select button:focus {
+    background: #EAECEC;
+    border-radius: 3px;
+    color: #222;
+}
+
+.ally-av-select .caret {
+    border-top: 6px dashed;
+    border-right: 6px solid transparent;
+    border-left: 6px solid transparent;
+    margin: 0;
+}
+
+/* Extra help */
+
+.ally-additional-help-student {
+    width: 100%;
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.ally-additional-help-student i {
+    display: inline-block;
+    font-size: 22px;
+    vertical-align: middle;
+}
+
+[dir="rtl"] .ally-additional-help-student {
+    text-align: right;
+}
+
+/* Conditions link */
+
+.ally-av-conditions {
+    padding: 8px 0 16px;
+}
+
+.ally-av-conditions p {
+    color: #666;
+    display: inline;
+    font-style: normal;
+}
+
+.ally-av-terms-of-use {
+    background-color: transparent;
+    border: none;
+    color: #1F65A3;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.ally-av-terms-of-use:focus {
+    outline: 2px solid #1F65A3;
+    outline-offset: 1px;
+    border-radius: 2px;
+}
+
+/* Conditions modal */
+
+.ally-av-conditions-modal-content {
+    padding: 30px;
+}
+
+.ally-av-disabled-modal-content {
+    padding: 30px;
+    text-align: center;
+}
+
+.ally-av-disabled-modal-content p {
+    margin: 15px 0 0;
+    padding: 0 25%;
+}
+
+/* Help modal */
+
+.ally-av-help-modal-content-container {
+    margin-bottom: 30px;
+}
+
+.ally-av-help-modal-content,
+.ally-av-help-modal-content-expert {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+}
+
+.ally-av-help-modal-content > h3:first-child,
+.ally-av-help-modal-content > h4:first-child,
+.ally-av-help-modal-content > h5:first-child,
+.ally-av-help-modal-content > h6:first-child {
+    margin-top: 0;
+}
+
+.ally-av-help-modal-content > h3,
+.ally-av-help-modal-content-expert > h3 {
+    font-size: 24px;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.ally-av-help-modal-content > h4 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.ally-av-help-modal-content > h5 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.ally-av-help-modal-content > h6 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.ally-av-help-modal-content :last-child {
+    margin-bottom: 0;
+}
+
+.ally-av-help-modal-content-expert form {
+    margin-bottom: 25px;
+}
+
+.ally-av-help-modal-content-expert form textarea {
+    width: 100%;
+}
+
+.ally-av-help-modal-content-expert form button {
+    float: right;
+    margin-top: 5px;
+}
+
+[dir="rtl"] .ally-av-help-modal-content-expert form button {
+    float: left;
+}
+
+.ally-av-help-modal-content-expert-confirmation {
+    padding: 30px 30px 0;
+    text-align: center;
+}
+
+.ally-av-help-modal-content-expert label {
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+.ally-av-help-modal-expert-failed i {
+    color: #C00;
+}
+
+/* Custom modal tabs */
+
+.ally-av-tabs {
+    background-color: #EAECEC;
+    padding-top: 16px;
+}
+
+.ally-av-tabs.nav-tabs li {
+    margin-left: 8px;
+}
+
+[dir="rtl"] .ally-av-tabs.nav-tabs li {
+    margin-left: unset;
+    margin-right: 8px;
+}
+
+.ally-av-tabs.nav-tabs a {
+    color: #222;
+    font-weight: normal;
+}
+
+.ally-av-tabs.nav-tabs a:active,
+.ally-av-tabs.nav-tabs a:hover {
+    background-color: #FAFAFA;
+    color: #444;
+}
+
+.ally-av-help-modal-content h3 {
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.ally-av-help-modal-content-expert h3 {
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.ally-av-help-modal-content-container p a {
+    color: #337AB7;
+    text-decoration: none;
+}
+
+.ally-av-help-modal-content-container a:focus,
+.ally-av-help-modal-content-container a:hover {
+    color: #23527C;
+    text-decoration: underline;
+}
+
+.ally-av-selected h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+h3.ally-files-heading {
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.ally-av-tabs.nav-tabs li.active a {
+    color: #444;
+}
+
+.ally-av-tabs.nav-tabs > li > a {
+    height: 70px;
+    margin: 0;
+}
+
+[dir="rtl"] .nav-tabs > li {
+    float: right;
+}
+
+.ally-av-tabs.nav-tabs li a span {
+    margin-top: 8px;
+}
+
+/* Text area */
+
+.ally-av-textarea {
+    border: solid 1px #9B9B9B;
+    border-radius: 3px;
+
+    /* Just enough for 4 lines without the container scrolling */
+    height: 105px;
+    position: relative;
+}
+
+.ally-av-textarea textarea {
+    border: none;
+    height: 100%;
+    padding: 10px;
+    resize: none;
+    width: 75%;
+}
+
+/* Custom modal tab icons */
+
+.ally-av-tab-icons {
+    background-repeat: no-repeat;
+    display: inline-block;
+    height: 36px;
+    margin: 0 20px;
+    padding: 8px 8px 0 40px;
+}
+
+[dir="rtl"] .ally-av-tab-icons {
+    margin: 0 26px 0 24px;
+    padding: 8px 40px 0 8px;
+}
+
+.ally-av-download-options {
+    background-image: url(/static/iconCustomDownloadOptions-Black.47f020b8f2a21a9afd67.svg);
+    background-position: 0 4px;
+}
+
+.ally-av-library-reference {
+    background-image: url(/static/iconCustomLibraryReference-Black.5da8ba45cc478955a4c7.svg);
+}
+
+/* Library reference data list */
+
+.ally-av-library-reference-list {
+    margin-bottom: 10px;
+    padding: 0 20px 20px 60px;
+}
+
+.ally-av-library-reference-list dd a {
+    color: #1F65A3;
+    text-decoration: underline;
+}
+
+.ally-av-library-reference-list dd a:focus {
+    outline: 2px solid #1F65A3;
+    outline-offset: 1px;
+    border-radius: 2px;
+}
+
+.ally-av-library-reference-list dt,
+.ally-av-library-reference-list dd {
+    padding-bottom: 4px;
+}
+
+.ally-av-library-reference-list dt {
+    width: 80px;
+    text-align: left;
+}
+
+[dir="rtl"] .ally-av-library-reference-list dt {
+    float: right;
+}
+
+[dir="rtl"] .dl-horizontal dt {
+    text-align: left;
+}
+
+.dropdown-menu > li > button {
+    display: block;
+    padding: 3px 20px;
+    clear: both;
+    font-weight: 400;
+    line-height: 1.42857143;
+    color: #333;
+    white-space: nowrap;
+}
+
+.dropdown-menu > li > button:hover {
+    background-color: #F5F5F5;
+    color: #262626;
+    outline: none;
+}
+
+[dir="rtl"] .dropdown-menu {
+    left: auto;
+    right: 0;
+}
+
+@media only screen and (max-width: 520px) {
+    .dropdown-menu {
+        left: -124px;
+    }
+}
+
+.ally-av-library-reference-list dd {
+    margin-left: 80px;
+    overflow-wrap: break-word;
+}
+
+[dir="rtl"] .ally-av-library-reference-list dd {
+    margin-left: unset;
+    margin-right: 120px;
+}
+
+@media only screen and (max-width: 768px) {
+    .ally-av-library-reference-list {
+        padding-top: 20px;
+    }
+
+    .ally-av-library-reference-list dt {
+        width: auto;
+    }
+
+    .ally-av-library-reference-list dd {
+        margin-left: 0;
+    }
+
+    [dir="rtl"] .ally-av-library-reference-list dd {
+        margin-right: 60px;
+    }
+}
+
+/* Tab and list behavior at smaller widths */
+
+@media only screen and (max-width: 520px) {
+    .radio .ally-av-icon span {
+        display: none;
+    }
+
+    [dir="rtl"] span.ally-av-tab-icons.ally-av-download-options > span {
+        left: unset;
+    }
+
+    [dir=rtl] span.ally-av-tab-icons.ally-av-library-reference > span {
+        left: unset;
+    }
+
+    [dir="rtl"] .checkbox label,
+    [dir="rtl"] .radio label {
+        padding-left: unset;
+        padding-right: 20px;
+    }
+
+    [dir="rtl"] .checkbox-inline input[type=checkbox],
+    [dir="rtl"] .checkbox input[type=checkbox],
+    [dir="rtl"] .radio-inline input[type=radio],
+    [dir="rtl"] .radio input[type=radio] {
+        margin-left: unset;
+        margin-right: -20px;
+    }
+
+    .ally-av-tabs.nav-tabs li a span {
+        background-image: none;
+        margin: 0;
+        padding: 6px 8px 0;
+    }
+
+    .ally-av-tabs.nav-tabs > li > a {
+        height: 50px;
+    }
+}
+
+/* Descriptions */
+
+.ally-av-description {
+    color: #666;
+    width: 100%;
+}
+
+.ally-av-audio-container,
+.ally-av-deferred-container,
+.ally-av-failed-container,
+.ally-av-succeeded-container {
+    text-align: center;
+}
+
+.ally-av-help-modal-content-expert-confirmation img {
+    margin-bottom: 30px;
+}
+
+.ally-av-failed-container .ally-av-indicator {
+    color: #C00;
+}
+
+.ally-av-audio-container audio {
+    margin-top: 10px;
+    width: 100%;
+}
+
+/* Learn specific skinning */
+
+.ally-av-lms-learn .modal-content {
+    border: 1px solid #333;
+    border-radius: 0;
+}
+
+.ally-av-lms-learn[dir="rtl"] .modal-content {
+    border-radius: 1px;
+}
+
+.ally-av-lms-learn .modal-header {
+    background-color: #333;
+    border-bottom: 1px solid #333;
+    color: #FFF;
+    padding: 22px 30px;
+}
+
+.ally-av-lms-learn .modal-header .close {
+    color: #FFF;
+}
+
+.ally-av-lms-learn .btn {
+    background-color: #E9E9E9;
+    border-radius: 2px;
+    border-width: 0;
+    color: #000;
+    padding: 10px 15px;
+}
+
+.ally-av-lms-learn .btn i {
+    display: none;
+}
+
+.ally-av-lms-learn .btn.btn-default {
+    float: left;
+}
+
+.ally-av-lms-learn[dir="rtl"] .btn.btn-default {
+    float: none !important;
+    margin-left: 5px;
+}
+
+.ally-av-lms-learn .btn.btn-default:focus,
+.ally-av-lms-learn .btn.btn-default:hover {
+    background-color: #DDD;
+}
+
+.ally-av-lms-learn .btn.btn-primary {
+    background-color: #333;
+    color: #FFF;
+}
+
+.ally-av-lms-learn .btn.btn-primary.download-button,
+.btn.btn-primary.btn-focus {
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.ally-av-lms-learn .btn.btn-primary:hover {
+    background-color: #FFF;
+    color: #000;
+}
+
+.download-icon {
+    display: inline-block;
+    width: 22px;
+    height: 14px;
+    background-image: url(/static/iconAllyDownload-IC-White.e0e47f561bf363440273.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.btn.btn-primary.download-button:focus,
+.btn.btn-primary.btn-focus:focus {
+    background-color: #FFF;
+    color: black;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+
+.btn.btn-primary.download-button:focus .download-icon,
+.btn.btn-primary.download-button:hover .download-icon {
+    background-image: url(/static/iconAllyDownload-IC-Black.fd6c877102620947123d.svg);
+}
+
+.ally-av-lms-learn .modal-footer {
+    background-color: #F8F8F8;
+    border: none;
+}
+
+/* Moodle specific skinning */
+
+.ally-av-lms-moodle {
+    font-family: "Roboto", "Fira Sans", "Segoe UI", "HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.ally-av-lms-moodle .modal-footer,
+.ally-av-lms-moodle .modal-header {
+    background-color: #FFF;
+    border-radius: 0;
+}
+
+.ally-av-lms-moodle .modal-header {
+    border-bottom: 1px solid #F5F5F5;
+    padding-left: 15px;
+}
+
+.ally-av-lms-moodle .modal-header h2 {
+    font-size: 24px;
+}
+
+.ally-av-lms-moodle .modal-header .ally-av-select {
+    line-height: 24px;
+}
+
+.ally-av-lms-moodle .modal-footer {
+    border-top: 1px solid #F5F5F5;
+    text-align: center;
+    padding: 13px;
+}
+
+.ally-av-lms-moodle[dir="rtl"] .modal-footer {
+    padding-left: 20px;
+}
+
+.ally-av-lms-moodle .btn {
+    background-color: #333;
+    border: 1px solid #333;
+    color: #FFF;
+    padding: 6px 20px;
+}
+
+.ally-av-lms-moodle .btn img {
+    display: none;
+}
+
+.ally-av-lms-moodle .btn:focus,
+.ally-av-lms-moodle .btn:hover {
+    background-color: #FFF;
+    color: #333;
+}
+
+.ally-av-lms-moodle .btn + .btn {
+    margin-left: 20px;
+}
+
+.ally-av-lms-moodle .btn i {
+    display: none;
+}
+
+.ally-av-lms-moodle .ally-av-description {
+    font-style: normal;
+}
+
+/* Schoology specific skinning */
+
+.ally-av-lms-schoology {
+    font-family: "Lucida Grande", Tahoma, Verdana, Arial, sans-serif;
+}
+
+.ally-av-lms-schoology .ally-av-mask {
+    background-color: unset;
+}
+
+.ally-av-lms-schoology .modal-header {
+    background-color: #444;
+    color: #FFF;
+}
+
+.ally-av-lms-schoology .modal-dialog {
+    border: 10px solid rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    box-shadow: unset;
+    -webkit-box-shadow: unset;
+}
+
+@media only screen and (min-height: 600px) {
+    .ally-av-lms-schoology .modal-dialog {
+        margin: 100px auto;
+    }
+}
+
+.ally-av-lms-schoology .modal-header,
+.ally-av-lms-schoology .modal-content {
+    border-color: #000;
+    border-radius: unset;
+}
+
+.ally-av-lms-schoology .modal-header button.close {
+    color: #FFF;
+}
+
+.ally-av-lms-schoology .btn {
+    border-radius: 0;
+    font-weight: bold;
+}
+
+.ally-av-lms-schoology .btn.btn-primary {
+    background-color: #337DBC;
+    border: 1px solid #023D5A;
+}
+
+.ally-av-lms-schoology .modal-footer {
+    padding: 5px;
+    text-align: center;
+}
+
+/* Web Community Manager specific skinning */
+
+.ally-av-lms-wcm {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.ally-av-lms-wcm .modal-footer,
+.ally-av-lms-wcm .modal-header {
+    background-color: #FFF;
+    border-radius: 0;
+    padding: 24px;
+}
+
+.ally-av-lms-wcm .modal-header h2 {
+    font-size: 18px;
+}
+
+.ally-av-lms-wcm .modal-header .ally-av-select {
+    line-height: 24px;
+}
+
+.ally-av-lms-wcm .modal-footer {
+    border-top: 1px solid #F5F5F5;
+    padding-top: 10px;
+}
+
+.ally-av-lms-wcm .btn {
+    background-color: #E9E9E9;
+    border-radius: 3px;
+    border-width: 0;
+    color: #000;
+    padding: 7px 35px;
+}
+
+.ally-av-lms-wcm .btn i {
+    display: none;
+}
+
+.ally-av-lms-wcm .btn.btn-default {
+    float: left;
+}
+
+.ally-av-lms-wcm .btn.btn-default:focus,
+.ally-av-lms-wcm .btn.btn-default:hover {
+    background-color: #DDD;
+}
+
+.ally-av-lms-wcm .btn.btn-primary {
+    background-color: #333;
+    color: #FFF;
+}
+
+.ally-av-lms-wcm .btn.btn-primary:focus,
+.ally-av-lms-wcm .btn.btn-primary:hover {
+    background-color: #555;
+    color: #FFF;
+}
+
+/* D2L specific skinning */
+
+.ally-av-lms-d2l {
+    color: #565A5C;
+}
+
+.ally-av-lms-d2l .modal-header {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.ally-av-lms-d2l .modal-header button {
+    border: 1px solid transparent;
+    border-radius: 7px;
+}
+
+.ally-av-lms-d2l .modal-header button.close {
+    padding: 2px;
+}
+
+.ally-av-lms-d2l .modal-header button:focus,
+.ally-av-lms-d2l .modal-header button:hover {
+    background-color: #FFF;
+    border-color: #B9C2D0;
+    color: #1B5295;
+}
+
+.ally-av-lms-d2l .modal-body .radio label {
+    border-bottom: 0;
+}
+
+.ally-av-lms-d2l .ally-av-deferred-container .modal-body,
+.ally-av-lms-d2l .ally-av-failed-container .modal-body {
+    padding: 60px 30px;
+}
+
+.ally-av-lms-d2l .ally-av-conditions-modal-content {
+    padding: 20px 30px;
+}
+
+.ally-av-lms-d2l .modal .modal-footer {
+    background-color: #FFF;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.ally-av-lms-d2l .modal .modal-footer > div.ally-av-conditions {
+    padding-top: 0;
+    width: 100%;
+}
+
+.ally-av-lms-d2l .modal .modal-footer .btn {
+    background-color: #F9FAFB;
+    border-color: #D3D9E3;
+    border-radius: 7px;
+    color: #565A5C;
+    font-weight: 700;
+    margin: 0 10px 0 0;
+    padding: 10px 30px;
+    order: 2;
+}
+
+.ally-av-lms-d2l[dir="rtl"] .modal .modal-footer .btn {
+    margin: 0 0 0 10px;
+}
+
+.ally-av-lms-d2l .modal .modal-footer .btn:focus,
+.ally-av-lms-d2l .modal .modal-footer .btn:hover {
+    background-color: #E6EAF0;
+}
+
+.ally-av-lms-d2l .modal .modal-footer .btn-primary {
+    background-color: #006FBF;
+    border-color: #005694;
+    color: #FFF;
+    order: 1;
+}
+
+.ally-av-lms-d2l[dir="rtl"] .modal .modal-footer .btn.btn-primary {
+    margin: unset;
+}
+
+.ally-av-lms-d2l .modal .modal-footer .btn-primary:focus,
+.ally-av-lms-d2l .modal .modal-footer .btn-primary:hover {
+    border: 1px solid;
+    background-color: #FFF;
+    color: #000;
+}
+
+.ally-av-lms-d2l .modal .modal-header button:focus,
+.ally-av-lms-d2l .modal .modal-footer .btn:focus,
+.ally-av-lms-d2l .modal .modal-footer .btn-primary:focus {
+    color: #000;
+    background-color: #FFF;
+}
+
+/* Web specific skinning. */
+
+/* Buttons. */
+
+.ally-av-lms-web .modal-header button.close:focus {
+    background: #FFF;
+    border: 2px solid #222;
+    color: #222;
+}
+
+.ally-av-lms-web .btn.btn-default {
+    background-color: #DDD;
+    border: 2px solid transparent;
+    padding: 6px 25px;
+}
+
+.ally-av-lms-web .btn.btn-default:focus {
+    background-color: #FFF;
+    border: 2px solid #222;
+    color: #222;
+}
+
+.ally-av-lms-web .btn.btn-default:hover {
+    background-color: #222;
+    color: #FFF;
+}
+
+.ally-av-lms-web .btn.btn-primary {
+    background-color: #000;
+    border: 2px solid transparent;
+}
+
+.ally-av-lms-web .btn.btn-primary:focus {
+    background: #FFF;
+    border: 2px solid #222;
+    color: #222;
+}
+
+.ally-av-lms-web .btn.btn-primary:focus img,
+.ally-av-lms-web .btn.btn-primary:hover img {
+    filter: invert(1);
+}
+
+.ally-av-lms-web .btn.btn-primary:hover {
+    background-color: #E9E9E9;
+    color: #222;
+}
+
+/* Modal structure. */
+
+.ally-av-lms-web .modal-content {
+    border-radius: 0;
+}
+
+.ally-av-lms-web .modal-header {
+    border: none;
+    padding-bottom: 25px;
+    padding-top: 25px;
+}
+
+.ally-av-lms-web .modal-header .ally-av-modal-title {
+    margin-top: 2px;
+}
+
+.ally-av-lms-web .modal-header button.close {
+    padding: 0;
+}
+
+.ally-av-lms-web .modal-header button.close i {
+    font-size: 36px;
+}
+
+.ally-av-lms-web .modal-body {
+    padding-top: 0;
+}
+
+/* When a library reference is available, the options should be padded away from the tabs a bit */
+.ally-av-lms-web ul.nav.nav-tabs + .ally-av-options .modal-body {
+    padding-top: 20px;
+}
+
+/** When a WEB file has a library reference, the tabs can be slightly smaller */
+.ally-av-lms-web ul.nav.nav-tabs.ally-av-tabs {
+    padding-top: 8px;
+}
+
+.ally-av-lms-web .modal-footer {
+    background: none;
+    border: none;
+    padding: 0 30px 30px;
+}
+
+.ally-av-lms-web .ally-av-conditions {
+    padding: 0 0 20px;
+}
+
+.ally-av-lms-web .modal-footer .btn.btn-default {
+    float: left;
+}
+
+.ally-av-lms-wcm[dir="rtl"] .modal-footer .btn.btn-default,
+.ally-av-lms-web[dir="rtl"] .modal-footer .btn.btn-default {
+    float: none;
+}
+
+/** BB Mobile skin */
+
+.ally-av-platform-ui-bbmobile .modal-dialog {
+    height: 100%;
+    margin: 0;
+    width: 100%;
+}
+
+.ally-av-platform-ui-bbmobile .modal-header {
+    display: none;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content {
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+    overflow-y: hidden;
+}
+
+.ally-av-platform-ui-bbmobile .model-content-loading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ally-av-platform-ui-bbmobile .model-content-loading .modal-footer {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-options {
+    display: flex;
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-options form {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-library-reference-view {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow-y: scroll;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-library-reference-view .ally-av-library-reference-list {
+    flex-grow: 1;
+    overflow-y: scroll;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-options form .modal-body {
+    flex: 1 0 auto;
+    height: calc(100% - 133px);
+    overflow-y: scroll;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-audio-container,
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-deferred-container,
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-disabled-modal-content,
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-failed-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-help-modal-content-container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin-bottom: 0;
+    overflow-y: scroll;
+}
+
+.ally-av-platform-ui-bbmobile .modal-content .ally-av-help-modal-content-container .ally-av-help-modal-content-expert-confirmation {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.ally-av-platform-ui-bbmobile .ally-av-deferred-container .modal-body,
+.ally-av-platform-ui-bbmobile .ally-av-failed-container .modal-body {
+    margin: auto;
+}
+
+.ally-av-new-icon {
+    display: flex;
+    padding: 3px 8px 2px;
+    height: 16px;
+    background: #047FA9;
+    border-radius: 30px;
+    margin: 0 16px;
+    justify-content: center;
+}
+
+.ally-av-new-icon-text {
+    font-size: 10px;
+    line-height: 11px;
+    color: #FFF;
+}
+
+.downloadlink-container > .downloadlink-selectedfile {
+    align-content: center;
+    align-items: center;
+    background-color: #F7F7F7;
+    color: inherit;
+    display: flex;
+    height: 100%;
+    min-height: 60px;
+    padding: 0 25px 0 30px;
+    text-decoration: none;
+    width: 100%;
+}
+
+.downloadlink-container > .downloadlink-selectedfile:hover {
+    background-color: #EAECEC;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon {
+    margin-right: 20px;
+    text-align: center;
+}
+
+[dir="rtl"] .downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon {
+    margin-left: 20px;
+    margin-right: 0;
+    text-align: center;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control {
+    margin-left: 25px;
+}
+
+[dir="rtl"] .downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control {
+    margin-left: unset;
+    margin-right: 10px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon,
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control {
+    flex: 0;
+}
+
+[dir="rtl"] .downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control img {
+    transform: scaleX(-1);
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon img {
+    height: 29px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon img.downloadlink-icon-page {
+    height: 21px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon img.downloadlink-icon-video {
+    height: 21px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-description {
+    align-items: flex-start;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-description > span {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-description > .downloadlink-description-subtitle {
+    color: #666;
+    cursor: text;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button {
+    margin: 0;
+    padding: 10px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button,
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button:hover {
+    transform: none;
+    transition: none;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button.downloadlink-control-select > div {
+    background: url(/static/iconCustomDownloadOptions-White.d83ef73ec214c1c93eb4.svg) no-repeat center;
+    background-size: contain;
+    height: 16px;
+    width: 16px;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button.downloadlink-control-select:focus {
+    background-color: #FFF;
+    border: solid 2px #222;
+    color: #222;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button.downloadlink-control-select:hover {
+    background-color: #E9E9E9;
+    border: solid 2px transparent;
+}
+
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button.downloadlink-control-select:focus > div,
+.downloadlink-container > .downloadlink-selectedfile > div.downloadlink-control button.downloadlink-control-select:hover > div {
+    background-image: url(/static/iconCustomDownloadOptions-Black.47f020b8f2a21a9afd67.svg);
+}
+
+.downloadlink-container .material-icons {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.downloadlink-container .ally-download-original button {
+    border: none;
+    background-color: transparent;
+    padding: 0;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hide the original file icon below the small-screen breakpoint */
+
+@media (max-width: 520px) {
+    .downloadlink-container > .downloadlink-selectedfile > div.downloadlink-icon {
+        display: none;
+    }
+}
+
+
+.downloadlinklist-container > ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}
+
+a,
+a:hover,
+a:focus,
+a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sr-only {
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+[dir="rtl"] .rtl-mirror-x {
+    transform: scaleX(-1);
+}
+
+
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%
+}
+
+.loading > svg-icon {
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.loading svg {
+    animation: spin 1s linear infinite;
+    margin: auto;
+    opacity: 1;
+    outline: none;
+    stroke: #333;
+    transition: opacity 0.2s linear;
+    width: 70px;
+}
+
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%
+}
+
+.loading > svg-icon {
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.loading svg {
+    animation: spin 1s linear infinite;
+    margin: auto;
+    opacity: 1;
+    outline: none;
+    stroke: #333;
+    transition: opacity 0.2s linear;
+    width: 70px;
+}
+
+
+.ally-note {
+    align-items: center;
+    display: flex;
+}
+
+.ally-note svg {
+    width: 22px;
+}
+
+.ally-note .ally-note-text {
+    border-left: 5px solid #222;
+    margin: 0 0 0 15px;
+    padding: 2px 0 2px 15px;
+}
+
+[dir="rtl"] .ally-note .ally-note-text {
+    border-left: 0;
+    border-right: 5px solid #222;
+    margin: 0 15px 0 0;
+    padding: 2px 15px 2px 0;
+}
+
+.ally-note .ally-note-text :first-child {
+    margin-top: 0;
+}
+
+.ally-note .ally-note-text :last-child {
+    margin-bottom: 0;
+}
+
+.ngx-pagination {
+	margin-left: 0;
+	margin-bottom: 1rem;
+}
+
+.ngx-pagination::before,
+.ngx-pagination::after {
+	content: ' ';
+	display: table;
+}
+
+.ngx-pagination::after {
+	clear: both;
+}
+
+.ngx-pagination li {
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-ms-user-select: none;
+	margin-right: 0.0625rem;
+	border-radius: 0;
+}
+
+.ngx-pagination li {
+	display: inline-block;
+}
+
+.ngx-pagination a,
+.ngx-pagination button {
+	color: #0a0a0a;
+	display: block;
+	padding: 0.1875rem 0.625rem;
+	border-radius: 0;
+}
+
+.ngx-pagination a:hover,
+.ngx-pagination button:hover {
+	background: #e6e6e6;
+}
+
+.ngx-pagination .current {
+	padding: 0.1875rem 0.625rem;
+	background: #2199e8;
+	color: #fefefe;
+	cursor: default;
+}
+
+.ngx-pagination .disabled {
+	padding: 0.1875rem 0.625rem;
+	color: #cacaca;
+	cursor: default;
+}
+
+.ngx-pagination .disabled:hover {
+	background: transparent;
+}
+
+.ngx-pagination a,
+.ngx-pagination button {
+	cursor: pointer;
+}
+
+.ngx-pagination .pagination-previous a::before,
+.ngx-pagination .pagination-previous.disabled::before {
+	content: '«';
+	display: inline-block;
+	margin-right: 0.5rem;
+}
+
+.ngx-pagination .pagination-next a::after,
+.ngx-pagination .pagination-next.disabled::after {
+	content: '»';
+	display: inline-block;
+	margin-left: 0.5rem;
+}
+
+.ngx-pagination .pagination-previous-label,
+.ngx-pagination .pagination-next-label {
+    display: inline;
+}
+
+.ngx-pagination .pagination-previous-icon,
+.ngx-pagination .pagination-next-icon {
+    display: none;
+    font-size: 34px;
+}
+
+.ngx-pagination .show-for-sr {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+}
+
+.ngx-pagination .small-screen {
+	display: none;
+}
+
+@media screen and (max-width: 320px) {
+    .ngx-pagination .pagination-previous-label,
+    .ngx-pagination .pagination-next-label {
+        display: none;
+    }
+
+    .ngx-pagination .pagination-previous-icon,
+    .ngx-pagination .pagination-next-icon {
+        display: inline;
+    }
+}
+

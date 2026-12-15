@@ -15,7 +15,7 @@ function loadInclude(id, url) {
 
     // Change the header title on the forecast page only
     if (id === "site-header" &&
-        window.location.pathname.includes("forecast")) {
+        window.location.pathname.includes("weather")) {
 
         const logo = target.querySelector(".logo");
 
@@ -30,6 +30,6 @@ function loadInclude(id, url) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    loadInclude("site-header", "/header.html");
-    loadInclude("site-footer", "/footer.html");
+    loadInclude("site-header", "header.html");
+    loadInclude("site-footer", "footer.html");
 });
