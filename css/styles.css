@@ -955,3 +955,25 @@ body.forecast-page {
         flex-direction: column;
     }
 }
+/* Make the entire fishing trip card clickable */
+a.trip-card {
+    display: block;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s ease,
+                background-color 0.2s ease;
+}
+
+/* Highlight the card when hovering */
+a.trip-card:hover,
+a.trip-card:focus-visible {
+    background-color: #164e63;
+    transform: translateY(-5px);
+}
+
+/* Remove underlines from card text */
+a.trip-card h3,
+a.trip-card p {
+    text-decoration: none;
+}
