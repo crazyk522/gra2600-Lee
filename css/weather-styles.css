@@ -245,3 +245,162 @@ body.forecast-page {
         padding: 15px;
     }
 }
+
+/* Website navigation header */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: #164e63;
+    padding: 20px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Shared header container */
+.site-header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    max-width: none;
+    border: none;
+}
+
+/* Prevent duplicate header styling */
+.site-header .site-header {
+    position: static;
+    padding: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+/* Website logo */
+.site-header .logo {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    margin-right: 0;
+    font-weight: normal;
+}
+
+/* Navigation menu */
+.site-header .nav {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Navigation buttons */
+.site-header .nav li {
+    background-color: #e8f1f5;
+    padding: 10px 12px;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Navigation links */
+.site-header .nav li a {
+    text-transform: uppercase;
+    color: #164e63;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+/* Hide checkbox */
+#nav-toggle {
+    display: none;
+}
+
+/* Hide hamburger on desktop */
+.site-header .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+/* Hamburger lines */
+.site-header .hamburger span {
+    display: block;
+    width: 30px;
+    height: 4px;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* Hamburger animation */
+#nav-toggle:checked + .hamburger span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+#nav-toggle:checked + .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+#nav-toggle:checked + .hamburger span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Keep weather banner below the header */
+body.forecast-page {
+    margin: 0;
+    padding-top: 140px;
+}
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+
+    .site-header .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        position: static;
+        margin: 10px auto 0;
+        cursor: pointer;
+    }
+
+    .site-header nav {
+        display: none;
+        flex-basis: 100%;
+        width: 100%;
+        background-color: #164e63;
+    }
+
+    #nav-toggle:checked ~ nav {
+        display: block;
+    }
+
+    .site-header .nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding: 0;
+    }
+
+    .site-header .nav > li {
+        padding: 12px;
+        background-color: #263238;
+        border-bottom: 1px solid #607d8b;
+    }
+
+    .site-header .nav li a {
+        color: white;
+        font-size: 18px;
+    }
+}
