@@ -812,3 +812,146 @@ body.forecast-page {
         text-align: center;
     }
 }
+
+/* =========================
+   About Us Page
+   ========================= */
+
+.about-page {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Page introduction */
+.about-intro {
+    background-color: #d5e7ed;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.about-intro h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* Main content sections */
+.about-section {
+    padding: 35px 25px;
+}
+
+.about-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-section ul {
+    padding-left: 30px;
+}
+
+.about-section li {
+    margin-bottom: 10px;
+}
+
+/* Explore our charter */
+.about-team {
+    background-color: #d5e7ed;
+    padding: 35px 25px;
+}
+
+.about-team h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Three equal cards */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual cards */
+.about-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #263238;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.about-card h3 {
+    color: white;
+    background: transparent;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* About page buttons */
+.about-button {
+    display: inline-block;
+    background-color: #164e63;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.about-card .about-button {
+    margin-top: auto;
+}
+
+.about-button:hover {
+    background-color: #24718a;
+    color: white;
+}
+
+/* Booking section */
+.about-contact {
+    background-color: #d5e7ed;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.about-contact h2 {
+    margin-bottom: 15px;
+}
+
+.about-contact p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+.about-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding: 25px 15px;
+    }
+
+    .about-links {
+        flex-direction: column;
+    }
+}
