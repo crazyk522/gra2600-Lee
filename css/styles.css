@@ -706,3 +706,109 @@ body.forecast-page {
 * {
     outline: 0px solid red;
 }
+
+/* Homepage content sections */
+.home-welcome,
+.home-gallery,
+.home-explore,
+.home-fishing,
+.home-benefits,
+.home-weather,
+.home-contact {
+    padding: 30px 25px;
+}
+
+/* Homepage headings */
+.home-welcome h2,
+.home-gallery h2,
+.home-explore h2,
+.home-fishing h2,
+.home-benefits h2,
+.home-weather h2,
+.home-contact h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* Homepage paragraphs */
+.home-welcome p,
+.home-gallery p,
+.home-explore p,
+.home-fishing p,
+.home-benefits p,
+.home-weather p,
+.home-contact p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+/* Alternating section backgrounds */
+.home-explore,
+.home-benefits,
+.home-contact {
+    background-color: #d5e7ed;
+}
+
+/* Homepage lists */
+.home-fishing ul,
+.home-benefits ul {
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+.home-fishing li,
+.home-benefits li {
+    margin-bottom: 8px;
+}
+
+/* Homepage navigation buttons */
+.home-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.home-links a,
+.home-button {
+    display: inline-block;
+    background-color: #164e63;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.home-links a:hover,
+.home-button:hover {
+    background-color: #24718a;
+    color: white;
+}
+
+/* Final booking section */
+.home-contact {
+    text-align: center;
+}
+
+.home-contact .home-links {
+    justify-content: center;
+}
+
+/* Homepage mobile layout */
+@media (max-width: 600px) {
+
+    .home-welcome,
+    .home-gallery,
+    .home-explore,
+    .home-fishing,
+    .home-benefits,
+    .home-weather,
+    .home-contact {
+        padding: 25px 15px;
+    }
+
+    .home-links {
+        flex-direction: column;
+        text-align: center;
+    }
+}
